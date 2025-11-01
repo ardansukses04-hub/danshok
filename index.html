@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ArdanShop - Camilan Lezat & Basreng Kekinian</title>
+  <meta name="description" content="ArdanShop - pusat makanan ringan kekinian! Nikmati basreng pedas, camilan gurih, dan aneka snack viral dengan harga hemat.">
+  <style>
+    * {margin:0;padding:0;box-sizing:border-box;font-family:"Poppins",sans-serif;}
+    body {background:#fffaf4;color:#333;line-height:1.6;}
+    header {background:#ffb84d;padding:15px 0;text-align:center;box-shadow:0 2px 6px rgba(0,0,0,.1);}
+    header h1 {color:#fff;font-size:1.8rem;}
+    nav a {color:#fff;text-decoration:none;margin:0 10px;font-weight:500;}
+    nav a:hover {text-decoration:underline;}
+    .hero {text-align:center;padding:60px 20px;background:linear-gradient(135deg,#ffcc66,#ff9966);color:#fff;}
+    .hero h2 {font-size:2.2rem;margin-bottom:15px;}
+    .hero p {max-width:600px;margin:auto;margin-bottom:20px;}
+    .btn {background:#fff;color:#ff6600;padding:10px 20px;border-radius:8px;text-decoration:none;font-weight:600;}
+    .btn:hover {background:#ffe8cc;}
+    .container {max-width:1100px;margin:auto;padding:40px 20px;}
+    .products {display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;}
+    .card {background:#fff;border-radius:12px;box-shadow:0 3px 8px rgba(0,0,0,.08);padding:15px;text-align:center;transition:transform .2s;}
+    .card:hover {transform:translateY(-5px);}
+    .card img {max-width:100%;border-radius:10px;}
+    .card h3 {margin:10px 0;color:#ff6600;}
+    .btn-buy {background:#ff6600;color:#fff;padding:8px 16px;border-radius:8px;text-decoration:none;font-weight:600;}
+    .btn-buy:hover {background:#e65500;}
+    section h2 {text-align:center;margin-bottom:20px;color:#ff6600;}
+    .reviews {display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px;}
+    .review {background:#fff;padding:20px;border-radius:10px;box-shadow:0 2px 6px rgba(0,0,0,.06);}
+    form {text-align:center;margin-top:20px;}
+    input[type=email]{padding:10px;width:80%;max-width:350px;border:1px solid #ccc;border-radius:8px;margin-bottom:10px;}
+    footer {text-align:center;padding:25px 10px;background:#ffb84d;color:#fff;margin-top:40px;}
+    .faq {background:#fff3e0;padding:20px;border-radius:10px;}
+    .faq-item {margin-bottom:15px;}
+    @media(max-width:600px){.hero h2{font-size:1.6rem;}}
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>ArdanShop</h1>
+    <nav>
+      <a href="#produk">Produk</a>
+      <a href="#ulasan">Ulasan</a>
+      <a href="#faq">FAQ</a>
+      <a href="#kontak">Kontak</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Camilan Kekinian, Rasa Bikin Nagih!</h2>
+    <p>Selamat datang di <strong>ArdanShop</strong> — tempatnya makanan ringan viral dan basreng pedas yang bikin kamu nggak bisa berhenti ngemil 😋</p>
+    <a href="#produk" class="btn">Lihat Produk Sekarang</a>
+  </section>
+
+  <section class="container" id="produk">
+    <h2>Produk Unggulan</h2>
+    <div class="products">
+      <div class="card">
+        <img src="https://via.placeholder.com/400x250?text=Basreng+Pedas" alt="Basreng Pedas">
+        <h3>Basreng Pedas Level 5</h3>
+        <p>Basreng super pedas dengan bumbu khas Bandung. Renyah, gurih, dan bikin nagih!</p>
+        <p><strong>Harga:</strong> Rp15.000</p>
+        <a href="https://tokopedia.com/?ref=ardanshop" target="_blank" class="btn-buy">Beli Sekarang</a>
+      </div>
+
+      <div class="card">
+        <img src="https://via.placeholder.com/400x250?text=Keripik+Singkong" alt="Keripik Singkong Balado">
+        <h3>Keripik Singkong Balado</h3>
+        <p>Cemilan klasik rasa balado pedas manis. Cocok buat teman nonton atau nongkrong.</p>
+        <p><strong>Harga:</strong> Rp12.000</p>
+        <a href="https://shopee.co.id/?ref=ardanshop" target="_blank" class="btn-buy">Coba Sekarang</a>
+      </div>
+
+      <div class="card">
+        <img src="https://via.placeholder.com/400x250?text=Mix+Snack" alt="Mix Snack Kekinian">
+        <h3>Mix Snack Kekinian</h3>
+        <p>Kombinasi gurih antara makaroni, keripik, dan kacang. Banyak isi, harga bersahabat!</p>
+        <p><strong>Harga:</strong> Rp20.000</p>
+        <a href="https://blibli.com/?ref=ardanshop" target="_blank" class="btn-buy">Lihat Detail</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="container" id="ulasan">
+    <h2>Ulasan Pelanggan</h2>
+    <div class="reviews">
+      <div class="review">
+        <p>"Basreng-nya gila sih, pedasnya nampol banget! Cocok buat pecinta level ekstrem 🔥"</p>
+        <strong>- Dinda, Bandung</strong>
+      </div>
+      <div class="review">
+        <p>"Keripik singkongnya renyah, bumbunya pas, dan dikirim cepat. Mantap banget!"</p>
+        <strong>- Reza, Yogyakarta</strong>
+      </div>
+      <div class="review">
+        <p>"Snack mix-nya banyak isinya! Worth it buat harga segitu. Bakal order lagi deh."</p>
+        <strong>- Rani, Bekasi</strong>
+      </div>
+    </div>
+  </section>
+
+  <section class="container" id="faq">
+    <h2>FAQ (Pertanyaan Umum)</h2>
+    <div class="faq">
+      <div class="faq-item">
+        <strong>Apakah ArdanShop menjual produk sendiri?</strong>
+        <p>Kami menyediakan link rekomendasi camilan terbaik dari berbagai toko online terpercaya.</p>
+      </div>
+      <div class="faq-item">
+        <strong>Apakah ini website resmi jualan?</strong>
+        <p>Website ini adalah contoh situs affiliate, jadi link pembelian akan mengarah ke marketplace seperti Tokopedia atau Shopee.</p>
+      </div>
+      <div class="faq-item">
+        <strong>Bagaimana cara pesan?</strong>
+        <p>Klik tombol <em>"Beli Sekarang"</em> pada produk pilihanmu untuk langsung ke halaman penjual.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="container" id="kontak">
+    <h2>Dapatkan Promo & Info Snack Terbaru</h2>
+    <form onsubmit="alert('Terima kasih sudah langganan di ArdanShop!'); return false;">
+      <input type="email" placeholder="Masukkan email kamu..." required><br>
+      <button class="btn-buy" type="submit">Langganan Sekarang</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© <span id="year"></span> ArdanShop — Camilan Kekinian & Basreng Nagih</p>
+    <p style="font-size:0.85em;">Beberapa tautan bersifat afiliasi — tanpa biaya tambahan untuk kamu 😋</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
